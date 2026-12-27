@@ -20,6 +20,7 @@ CommentObserver
 Config
 config
 dblock
+Dependabot
 descendent
 dir
 erb
@@ -54,6 +55,7 @@ RSpec
 rspec
 rubocop
 RubyGems
+SHAs
 SimpleCov
 symlink
 tt
